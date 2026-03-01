@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="64" fill="#0a0e1a"/>
+  <rect width="512" height="512" rx="64" fill="url(#bg)"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer ring -->
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#00d4ff" stroke-width="8" opacity="0.3"/>
+  <!-- Inner accent circle -->
+  <circle cx="256" cy="256" r="100" fill="none" stroke="#00d4ff" stroke-width="3" opacity="0.6"/>
+  <!-- A lettermark -->
+  <text x="256" y="310" font-size="200" text-anchor="middle" fill="#00d4ff" font-family="monospace" font-weight="bold">A</text>
+</svg>
